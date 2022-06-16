@@ -77,7 +77,7 @@ http://localhost/
 
 <br>
 
-## `php artisan key:generate`
+### `php artisan key:generate`
 
 <br>
 
@@ -87,7 +87,7 @@ artisan コマンドで encryption key を設定する。
 
 <br>
 
-## `php artisan migrate:fresh --seed`
+### `php artisan migrate:fresh --seed`
 
 <br>
 
